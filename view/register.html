@@ -1,0 +1,162 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RentRide - Daftar Penyewa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="index.html" class="logo">Rent<span>Ride</span></a>
+
+        <nav>
+            <a href="index.html">Beranda</a>
+            <a href="vehicle.html">Kendaraan</a>
+            <a href="login.html">Masuk</a>
+        </nav>
+    </header>
+
+    
+    <main>
+        <section class="register-container">
+
+            <div class="register-choice" id="registerChoice">
+
+                <h2>Daftar Akun RentRide</h2>
+                <p>Pilih jenis akun yang ingin kamu daftarkan.</p>
+
+                <div class="choice-layout">
+
+                    <div class="choice-card">
+                        <div class="choice-icon">👤</div>
+                        <h3>Penyewa</h3>
+                        <p>Buat akun untuk mencari dan menyewa kendaraan.</p>
+                        <button class="btn btn-primary"
+                            onclick="showRegisterForm('customer')">
+                            Daftar Sebagai Penyewa
+                        </button>
+                    </div>
+
+                    <div class="choice-card">
+                        <div class="choice-icon">🏢</div>
+                        <h3>Pemilik Rental</h3>
+                        <p>Buat akun untuk mengelola usaha rental kendaraan.</p>
+                        <button class="btn btn-primary"
+                            onclick="showRegisterForm('owner')">
+                            Daftar Sebagai Pemilik
+                        </button>
+                    </div>
+
+                </div>
+
+                <p class="register-link">
+                    Sudah punya akun?
+                    <a href="login.html">Masuk sekarang</a>
+                </p>
+
+            </div>
+
+
+            <!-- FORM PENYEWA -->
+            <div class="form-card register-form hidden" id="customerRegister">
+
+                <h2>Daftar Akun Penyewa</h2>
+                <p>Lengkapi data diri untuk mulai menyewa kendaraan.</p>
+
+                <form id="registerCustomerForm">
+
+                    <div class="form-group">
+                        <label>NIK</label>
+                        <input type="text" id="registerNik"
+                            maxlength="16" minlength="16"
+                            placeholder="Masukkan NIK" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Nama Lengkap</label>
+                        <input type="text" id="registerNama" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Nomor Telepon</label>
+                        <input type="tel" id="registerHp"
+                        placeholder="Masukkan No HP" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Alamat</label>
+                        <textarea id="registerAlamat" required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">
+                        Daftar Sekarang
+                    </button>
+
+                </form>
+
+                <button type="button" class="btn btn-back"
+                    onclick="backToChoice()">
+                    Kembali
+                </button>
+
+            </div>
+
+
+            <!-- FORM PEMILIK RENTAL -->
+            <div class="form-card register-form hidden" id="ownerRegister">
+
+                <h2>Daftar Akun Pemilik Rental</h2>
+                <p>Lengkapi data usaha rental kendaraan kamu.</p>
+
+                <form id="registerDashboardForm">
+
+                    <div class="form-group">
+                        <label>Nama Lengkap</label>
+                        <input type="text" id="ownerNama" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="ownerIdentity">Username</label>
+                        <input
+                            type="text"
+                            id="ownerIdentity"
+                            placeholder="Masukkan username" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="ownerPassword">Password</label>
+                        <input
+                            type="password"
+                            id="ownerPassword"
+                            placeholder="Masukkan password" required>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">
+                        Daftar Sekarang
+                    </button>
+
+                </form>
+
+                <button type="button" class="btn btn-back"
+                    onclick="backToChoice()">
+                    Kembali
+                </button>
+
+            </div>
+
+        </section>
+    </main>
+
+
+    <footer>
+        <p>© 2026 RentRide.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script src="js/register.js"></script>
+
+</body>
+</html>

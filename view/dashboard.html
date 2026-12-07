@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RentRide - Dashboard Pemilik</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="dashboard.html" class="logo">Rent<span>Ride</span></a>
+
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="vehicle.html">Data Kendaraan</a>
+            <a href="rental.html">Data Penyewaan</a>
+        </nav>
+
+        <button onclick="logout()" class="btn btn-primary">Keluar</button>
+    </header>
+
+    <main>
+        <section class="dashboard">
+            <h1>Dashboard Pemilik Rental</h1>
+
+            <div class="dashboard-content">
+                <div class="card">
+                    <h3>Total Kendaraan</h3>
+                    <p id="totalKendaraan">0</p>
+                </div>
+
+                <div class="card">
+                    <h3>Kendaraan Disewa</h3>
+                    <p id="kendaraanDisewa">0</p>
+                </div>
+
+                <div class="card">
+                    <h3>Total Pendapatan</h3>
+                    <p id="totalPendapatan">Rp0</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 RentRide.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script src="js/dashboard.js"></script>
+</body>
+</html>

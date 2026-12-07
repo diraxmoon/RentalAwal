@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RentRide - Penyewaan</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="customer.html" class="logo">Rent<span>Ride</span></a>
+
+        <nav>
+            <a href="customer.html">Beranda</a>
+            <a href="vehicle.html">Kendaraan</a>
+            <a href="rental.html">Penyewaan</a>
+        </nav>
+
+        <button onclick="logout()" class="btn btn-primary">Keluar</button>
+    </header>
+
+    <main>
+        <section class="rental-container">
+            <h1>Form Penyewaan Kendaraan</h1>
+
+            <form id="rentalForm">
+                <label>Kendaraan</label>
+                <select id="vehicleId" required>
+                    <option value="">Pilih Kendaraan</option>
+                </select>
+
+                <label>Tanggal Mulai</label>
+                <input type="date" id="tanggalMulai" required>
+
+                <label>Tanggal Selesai</label>
+                <input type="date" id="tanggalSelesai" required>
+
+                <button type="submit" class="btn btn-primary">
+                    Ajukan Penyewaan
+                </button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 RentRide.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script src="js/rental.js"></script>
+</body>
+</html>

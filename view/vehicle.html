@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RentRide - Kendaraan</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="index.html" class="logo">Rent<span>Ride</span></a>
+
+        <nav>
+            <a href="index.html">Beranda</a>
+            <a href="vehicle.html">Kendaraan</a>
+        </nav>
+
+        <a href="vehicle.html" class="btn btn-primary">Lihat Kendaraan</a>
+        <a href="login.html" class="btn btn-primary">Masuk</a>
+    </header>
+
+    
+<main>
+    <section class="vehicle-container">
+        <h1>Daftar Kendaraan</h1>
+
+        <!-- Form Tambah Kendaraan -->
+        <div class="add-vehicle-container" id="formTambahKendaraan">
+            <h2>Tambah Kendaraan</h2>
+
+            <form id="addVehicleForm">
+
+                <label for="jenisKendaraan">Jenis Kendaraan</label>
+                <select id="jenisKendaraan" required>
+                    <option value="">Pilih jenis kendaraan</option>
+                    <option value="mobil">Mobil</option>
+                    <option value="motor">Motor</option>
+                    <option value="truck">Truck</option>
+                </select>
+
+                <label for="idKendaraan">ID Kendaraan</label>
+                <input type="text" id="idKendaraan" required>
+
+                <label for="plat">Nomor Plat</label>
+                <input type="text" id="plat" required>
+
+                <label for="merk">Merk</label>
+                <input type="text" id="merk" required>
+
+                <label for="model">Model</label>
+                <input type="text" id="model" required>
+
+                <label for="kapasitasTangki">Kapasitas Tangki (Liter)</label>
+                <input type="number" id="kapasitasTangki" step="0.1" min="0" required>
+
+                <label for="idBbm">Jenis Bahan Bakar</label>
+                <select id="idBbm" required>
+                    <option value="">Memuat data BBM...</option>
+                </select>
+
+                <!-- Khusus mobil -->
+                <div id="fieldKapasitasKursi" hidden>
+                    <label for="kapasitasKursi">Kapasitas Kursi</label>
+                    <input type="number" id="kapasitasKursi" min="1">
+                </div>
+
+                <!-- Khusus truck -->
+                <div id="fieldKapasitasTruck" hidden>
+                    <label for="kapasitas">Kapasitas Truck</label>
+                    <input type="number" id="kapasitas" min="1">
+                </div>
+
+                <label for="hargaSewa">Harga Sewa per Hari</label>
+                <input type="number" id="hargaSewa" min="1" required>
+
+                <button type="submit" class="btn btn-primary">
+                    Tambah Kendaraan
+                </button>
+
+            </form>
+        </div>
+
+        <div class="vehicle-list" id="vehicleList">
+            <!-- Data kendaraan ditampilkan melalui JavaScript -->
+        </div>
+    </section>
+</main>
+
+
+    <footer>
+        <p>© 2026 RentRide.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script src="js/vehicle.js"></script>
+</body>
+</html>
